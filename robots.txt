@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gaussimiritag-ux.github.io/factures/sitemap.xml
